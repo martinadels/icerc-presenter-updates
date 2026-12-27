@@ -1,7 +1,7 @@
 {
- "version": "1.5.8",
+ "version": "1.5.9",
  "minShell": "1.5.0",
- "sha256": "0a052fe083ecfc7708c888381a42267ddfe36fac0e62139a38bdc6f684704f4a",
- "notes": "Las diapositivas ya no se achican cuando hay muchas; nuevo control de tamaño (− / + o Ctrl + rueda).",
- "date": "2026-12-27T13:51:48.697Z"
+ "sha256": "176dea651738e392bcb56f01588b0ca0ce7e2b9797814bd98d2a71899708b75e",
+ "notes": "Tema de la app: claro, oscuro o igual al sistema (Configuración → General → Apariencia).",
+ "date": "2026-12-27T17:12:28.944Z"
 }
