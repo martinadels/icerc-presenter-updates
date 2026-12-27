@@ -1,7 +1,7 @@
 {
- "version": "1.5.9",
+ "version": "1.5.10",
  "minShell": "1.5.0",
- "sha256": "176dea651738e392bcb56f01588b0ca0ce7e2b9797814bd98d2a71899708b75e",
- "notes": "Tema de la app: claro, oscuro o igual al sistema (Configuración → General → Apariencia).",
- "date": "2026-12-27T17:12:28.944Z"
+ "sha256": "dd0532cbfd8424f1c45bf0c4c8e0f03bc4f301178b5487d2ce220b9360c16aaf",
+ "notes": "Arreglos: la Biblia vuelve a salir al aire (y contadores, textos y listas desde el culto); Esc, F8, F9 y F10 funcionan aunque el cursor esté en un buscador; las flechas ya no quedan trabadas en la barra de tamaño.",
+ "date": "2026-12-27T22:38:26.875Z"
 }
