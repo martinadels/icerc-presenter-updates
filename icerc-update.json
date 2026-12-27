@@ -1,7 +1,7 @@
 {
- "version": "1.6.0",
+ "version": "1.6.1",
  "minShell": "1.5.0",
- "sha256": "90d16c8e816093dc59ef09204ca4098a1f7c55495ee0505e03725179ec44452e",
- "notes": "Nuevo diseño: encabezado en una sola fila (Configuración siempre arriba a la derecha); la Biblia entra entera sin scroll; botón 🎨 Tema en lugar de la tira de temas; secciones que se sacan y se vuelven a poner desde ▦ Vista.",
- "date": "2026-12-27T23:21:11.484Z"
+ "sha256": "a61c1ea6fd6934e4789351a1dd6898f06125123a0b1685cd5f40d12a832273d9",
+ "notes": "Biblia en 2 versiones a la vez (una debajo de la otra, con su nombre), se prende y apaga con un botón; Apariencia en el menú Vista; arreglo de los interruptores en modo claro.",
+ "date": "2026-12-27T23:36:56.455Z"
 }
