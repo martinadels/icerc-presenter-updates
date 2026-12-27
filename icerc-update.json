@@ -1,7 +1,7 @@
 {
- "version": "1.5.7",
+ "version": "1.5.8",
  "minShell": "1.5.0",
- "sha256": "8b3e9479a65af287e693c9f0361f49f91a0385ebabf19e74a18004c37c5a3ca0",
- "notes": "Aviso claro cuando un .mufl de Holyrics viene cifrado (cómo exportarlo en JSON).",
- "date": "2026-12-27T13:47:12.091Z"
+ "sha256": "0a052fe083ecfc7708c888381a42267ddfe36fac0e62139a38bdc6f684704f4a",
+ "notes": "Las diapositivas ya no se achican cuando hay muchas; nuevo control de tamaño (− / + o Ctrl + rueda).",
+ "date": "2026-12-27T13:51:48.697Z"
 }
