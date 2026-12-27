@@ -1,7 +1,7 @@
 {
- "version": "1.5.10",
+ "version": "1.5.11",
  "minShell": "1.5.0",
- "sha256": "dd0532cbfd8424f1c45bf0c4c8e0f03bc4f301178b5487d2ce220b9360c16aaf",
- "notes": "Arreglos: la Biblia vuelve a salir al aire (y contadores, textos y listas desde el culto); Esc, F8, F9 y F10 funcionan aunque el cursor esté en un buscador; las flechas ya no quedan trabadas en la barra de tamaño.",
- "date": "2026-12-27T22:38:26.875Z"
+ "sha256": "7b2456436da8d1fbb71d25d3df9a91e5e655565b1d91a3feab443b96829319e7",
+ "notes": "Si una actualización recién publicada todavía no terminó de subir, la app reintenta sola a los 10 minutos.",
+ "date": "2026-12-27T22:42:04.399Z"
 }
