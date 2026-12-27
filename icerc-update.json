@@ -1,7 +1,7 @@
 {
- "version": "1.5.11",
+ "version": "1.6.0",
  "minShell": "1.5.0",
- "sha256": "7b2456436da8d1fbb71d25d3df9a91e5e655565b1d91a3feab443b96829319e7",
- "notes": "Si una actualización recién publicada todavía no terminó de subir, la app reintenta sola a los 10 minutos.",
- "date": "2026-12-27T22:42:04.399Z"
+ "sha256": "90d16c8e816093dc59ef09204ca4098a1f7c55495ee0505e03725179ec44452e",
+ "notes": "Nuevo diseño: encabezado en una sola fila (Configuración siempre arriba a la derecha); la Biblia entra entera sin scroll; botón 🎨 Tema en lugar de la tira de temas; secciones que se sacan y se vuelven a poner desde ▦ Vista.",
+ "date": "2026-12-27T23:21:11.484Z"
 }
