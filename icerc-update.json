@@ -1,7 +1,7 @@
 {
- "version": "1.6.1",
+ "version": "1.6.2",
  "minShell": "1.5.0",
- "sha256": "a61c1ea6fd6934e4789351a1dd6898f06125123a0b1685cd5f40d12a832273d9",
- "notes": "Biblia en 2 versiones a la vez (una debajo de la otra, con su nombre), se prende y apaga con un botón; Apariencia en el menú Vista; arreglo de los interruptores en modo claro.",
- "date": "2026-12-27T23:36:56.455Z"
+ "sha256": "e98500723498cbe18798917af5fce88c132fad2fd32b2526a2d1f27de76b678b",
+ "notes": "Borrar anuncios: botones siempre visibles, tecla Supr, Borrar desde Editar y Borrar varios a la vez; al borrar se sacan también de los cultos.",
+ "date": "2026-12-28T03:25:42.698Z"
 }
