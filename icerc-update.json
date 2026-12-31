@@ -1,7 +1,7 @@
 {
- "version": "1.9.1",
+ "version": "1.9.2",
  "minShell": "1.5.0",
- "sha256": "f36ff1d7fc169e4ee1cae4a37fbaa64cf9e79ecd622b79841679d8d0a9f3b235",
- "notes": "La letra del zócalo de OBS queda centrada.",
- "date": "2026-12-31T21:44:02.145Z"
+ "sha256": "d8cebc35d230ab03dff2adc8f6fd8f34aca84d85bf5abf74f0a549aff10e6e3c",
+ "notes": "Botón Probar en OBS con diagnóstico. Configuración: los botones y opciones quedan dentro de sus recuadros.",
+ "date": "2026-12-31T21:50:27.126Z"
 }
