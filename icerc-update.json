@@ -1,7 +1,7 @@
 {
- "version": "1.7.0",
+ "version": "1.8.0",
  "minShell": "1.5.0",
- "sha256": "6563b0454017562eb4a80ffbd91893d1b88fa112a96edf271ffbcdf2b82c49a0",
- "notes": "Nuevo: ✨ Crear fondo (Temas). Fondos animados con capas: haces de luz, rayos, partículas, estrellas, ondas, aurora, geometría, anillo de sonido, palabras; 20 plantillas; se mueven en vivo en el proyector y se pueden exportar como video MP4 en loop.",
- "date": "2026-12-31T18:22:59.425Z"
+ "sha256": "dae82bcba937de6a71204fa0f7f131f1ef3299475e0314abff2094ffc36dc8ef",
+ "notes": "Diseño nuevo moderno y minimalista. Secciones en el culto (Alabanza, Palabra…). Se quitó el estudio de transmisión: ahora OBS toma letras, versículos, textos, anuncios e imágenes con una dirección (Configuración → OBS).",
+ "date": "2026-12-31T18:43:32.390Z"
 }
