@@ -1,7 +1,7 @@
 {
- "version": "1.6.3",
+ "version": "1.7.0",
  "minShell": "1.5.0",
- "sha256": "200546206751e6e5f3631ad3fcf65867cb2747c188c7d46ef556db10a2af8d22",
- "notes": "La letra desplazable (Cine, Minimal, Spotify) ya no se corta a los costados, aunque se achiquen los márgenes; clic derecho en la ventana de temas sin cerrarla; sector de temas más compacto.",
- "date": "2026-12-31T15:36:42.145Z"
+ "sha256": "6563b0454017562eb4a80ffbd91893d1b88fa112a96edf271ffbcdf2b82c49a0",
+ "notes": "Nuevo: ✨ Crear fondo (Temas). Fondos animados con capas: haces de luz, rayos, partículas, estrellas, ondas, aurora, geometría, anillo de sonido, palabras; 20 plantillas; se mueven en vivo en el proyector y se pueden exportar como video MP4 en loop.",
+ "date": "2026-12-31T18:22:59.425Z"
 }
