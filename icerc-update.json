@@ -1,7 +1,7 @@
 {
- "version": "1.9.0",
+ "version": "1.9.1",
  "minShell": "1.5.0",
- "sha256": "9571e83a2c53b854e3da6a4c8a7c3f72105a42f3ac3be45a2221280e291d1608",
- "notes": "Vuelve el mensaje al retorno arriba. OBS automático: se conecta solo, crea y refresca la fuente del zócalo. Asistente IA (Gemini o Claude). 22 fondos nuevos estilo worship y 8 capas nuevas. Paletas minimalistas: Grafito, Bosque, Océano, Tierra y Atardecer.",
- "date": "2026-12-31T21:15:41.289Z"
+ "sha256": "f36ff1d7fc169e4ee1cae4a37fbaa64cf9e79ecd622b79841679d8d0a9f3b235",
+ "notes": "La letra del zócalo de OBS queda centrada.",
+ "date": "2026-12-31T21:44:02.145Z"
 }
