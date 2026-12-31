@@ -1,7 +1,7 @@
 {
- "version": "1.6.2",
+ "version": "1.6.3",
  "minShell": "1.5.0",
- "sha256": "e98500723498cbe18798917af5fce88c132fad2fd32b2526a2d1f27de76b678b",
- "notes": "Borrar anuncios: botones siempre visibles, tecla Supr, Borrar desde Editar y Borrar varios a la vez; al borrar se sacan también de los cultos.",
- "date": "2026-12-28T03:25:42.698Z"
+ "sha256": "200546206751e6e5f3631ad3fcf65867cb2747c188c7d46ef556db10a2af8d22",
+ "notes": "La letra desplazable (Cine, Minimal, Spotify) ya no se corta a los costados, aunque se achiquen los márgenes; clic derecho en la ventana de temas sin cerrarla; sector de temas más compacto.",
+ "date": "2026-12-31T15:36:42.145Z"
 }
